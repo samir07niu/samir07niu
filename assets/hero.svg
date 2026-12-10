@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<rect width="1200" height="280" rx="16" fill="#0D1117"/>
+<rect x="1" y="1" width="1198" height="278" rx="15" fill="none" stroke="#00FF00" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="60" cy="42" r="7" fill="#FF5F56"/><circle cx="84" cy="42" r="7" fill="#FFBD2E"/><circle cx="108" cy="42" r="7" fill="#27C93F"/>
+<text x="600" y="130" text-anchor="middle" font-family="monospace" font-size="72" font-weight="700" fill="#00FF00">CYBER07</text>
+<text x="600" y="175" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#FFFFFF">Samir Raja</text>
+<text x="600" y="210" text-anchor="middle" font-family="monospace" font-size="16" fill="#C9D1D9">BCA Cybersecurity  •  AWS Student Builder Leader  •  Cyber Crime Investigator</text>
+<text x="600" y="240" text-anchor="middle" font-family="monospace" font-size="14" fill="#00FF00">OSINT  •  Digital Forensics  •  Python  •  Founder, CyberHiveX Technologies</text>
+</svg>

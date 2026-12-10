@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:0d1117,100:003300&text=CYBER07&fontSize=64&fontColor=00FF00&fontAlign=50&animation=twinkling&desc=Samir%20Raja%20%C2%B7%20BCA%20Cybersecurity%20%C2%B7%20AWS%20Student%20Builder%20Leader%20%C2%B7%20Cyber%20Crime%20Investigator&descAlign=50&descSize=14" width="100%" alt="Samir Raja CYBER07 - BCA Cybersecurity, AWS Student Builder Leader, Cyber Crime Investigator" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Samir Raja CYBER07 - BCA Cybersecurity, AWS Student Builder Leader, Cyber Crime Investigator" />
+</p>
 
 <p align="center">
   <a href="https://samir-raja.cv"><img src="https://img.shields.io/badge/PORTFOLIO-00FF00?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio samir-raja.cv" /></a>
@@ -8,10 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=900&color=00FF00&center=true&width=640&lines=whoami+%3E+samir_raja+%5BCYBER07%5D;Digital+Forensics+%C2%B7+OSINT+%C2%B7+Cybercrime+Investigation;AWS+Student+Builder+Group+Leader+%40+NIU;Building+Rakshak+AI+%2B+JAAL+%2B+CyberHiveX" alt="typing animation" />
+  <img src="assets/terminal.svg" width="82%" alt="Terminal summary" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> whoami`
 
@@ -27,60 +29,54 @@ location    : Noida, India — from Bihar
 status      : [ OPEN TO ] Cybersecurity internships, DFIR / OSINT work, and IB / SSC preparation
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> ls ~/stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,go,bash,linux,kali,fastapi,flask,postgres,mysql,docker,git,github,vscode,aws&theme=dark&perline=8" alt="Tech stack" />
+  <img src="assets/stack.svg" width="100%" alt="Tech stack: languages, domains, backend, cloud" />
 </p>
 
 | Area | Tools |
 |---|---|
 | Languages | Python, C, C++, Go, Bash, TypeScript, SQL, Kotlin |
-| Domains | Digital Forensics, OSINT, VAPT, Red Teaming, Malware Analysis, Threat Intelligence, Cyber Criminology |
+| Domains | Digital Forensics, OSINT, VAPT, Red Teaming, Malware Analysis, Threat Intelligence |
 | Backend | FastAPI, Flask, PostgreSQL, MySQL, SQLite, Docker |
 | Cloud | AWS — Student Builder, S3, CloudFront, Route 53 |
 | Daily tools | Kali Linux, Wireshark, Nmap, Git, VS Code, Postman |
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> ./projects --featured`
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <b>Rakshak AI — Document Forensics Engine</b><br/>
-      <sub>Fake invoice / document detection, GSTIN check, risk 0-100. Phase 1: 32/32 tests pass.</sub><br/>
+      <a href="https://github.com/samir07niu/ccc-training-manual"><img src="assets/project-rakshak.svg" alt="Rakshak AI" /></a><br/>
       <a href="https://github.com/samir07niu/ccc-training-manual"><b>Related work</b></a> · Lab build, ask for demo
     </td>
     <td width="50%" align="center">
-      <b>JAAL — Anti Digital Arrest AI</b><br/>
-      <sub>Voice agent that engages scammers and builds FIR-ready evidence packs for 1930 / cybercrime.gov.in</sub><br/>
+      <img src="assets/project-jaal.svg" alt="JAAL" /><br/>
       <sub>Work in progress — needs Exotel + Sarvam AI keys for live calls</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <b>CCC Training Manual</b><br/>
-      <sub>30-module cybercrime investigation manual for Police / LEA, with labs and real Indian cases</sub><br/>
+      <a href="https://github.com/samir07niu/ccc-training-manual"><img src="assets/project-ccc.svg" alt="CCC Training Manual" /></a><br/>
       <a href="https://github.com/samir07niu/ccc-training-manual"><b>Repository</b></a>
     </td>
     <td width="50%" align="center">
-      <b>The Dark Web &amp; The Data Economy</b><br/>
-      <sub>20 chapters, Hindi + English — where your data is made, sold, and how to protect it</sub><br/>
+      <a href="https://github.com/samir07niu/dark-web-data-economy"><img src="assets/project-darkweb.svg" alt="Dark Web and Data Economy" /></a><br/>
       <a href="https://github.com/samir07niu/dark-web-data-economy"><b>Repository</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <b>Cyber Sentry Hub</b><br/>
-      <sub>Local password manager in Python Flask, Fernet-encrypted, zero cloud</sub><br/>
+      <a href="https://github.com/samir07niu/Cyber-Sentry-Hub"><img src="assets/project-sentry.svg" alt="Cyber Sentry Hub" /></a><br/>
       <a href="https://github.com/samir07niu/Cyber-Sentry-Hub"><b>Repository</b></a>
     </td>
     <td width="50%" align="center">
-      <b>AWS Student Builder — NIU</b><br/>
-      <sub>Website for the AWS Student Builder Group at NIU. IGNITION 2026 organiser.</sub><br/>
+      <a href="https://github.com/samir07niu/aws-student-builder-niu"><img src="assets/project-aws.svg" alt="AWS Student Builder NIU" /></a><br/>
       <a href="https://github.com/samir07niu/aws-student-builder-niu"><b>Repository</b></a> · <a href="https://samir07niu.github.io/aws-student-builder-niu/"><b>Live site</b></a>
     </td>
   </tr>
@@ -88,7 +84,7 @@ status      : [ OPEN TO ] Cybersecurity internships, DFIR / OSINT work, and IB /
 
 > **Also building:** [CyberHiveX Technologies](https://samir-raja.cv) — India's autonomous AI defense ecosystem, with Rakshak AI, JAAL, and AeroPulse. [Panther Hash Cracker](https://github.com/samir07niu/Panther-Hash-Cracker) and [Panther Intelligence Bot](https://github.com/samir07niu/Panther-Intelligence-bot) are lab-only learning tools.
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> cat experience.log`
 
@@ -109,30 +105,19 @@ status      : [ OPEN TO ] Cybersecurity internships, DFIR / OSINT work, and IB /
                  2nd year, focus on forensics, OSINT, and cloud
 ```
 
----
-
 ## `> ./journey`
 
-```console
-2025  BCA Cyber Security starts at NIU — from Bihar to Noida
-2026  APCSIP-2026 with UP Police → X Cyber Squad full-time → AWS Student Builder Leader
-      Code Odyssey 1st Prize → FutureCrime Summit → IGNITION 2026 → 2 Builder Center articles
-2027  Build Rakshak AI Phase 2 + JAAL, CLLMSE, GSoC 2027 preparation
-2028  BCA complete → SSC CGL + IB ACIO-II — Intelligence Bureau / CBI SI / NIA SI track
-```
+<p align="center">
+  <img src="assets/journey.svg" width="100%" alt="Engineering journey timeline" />
+</p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> grep -R "achievements" ./career`
 
-**Awards and recognition**
-
-| Year | What |
-|---|---|
-| 2026 | Code Odyssey Hackathon, GITM Gurugram — 1st Prize, Best Innovation, 12 Sep 2026 |
-| 2026 | Letter of Appreciation — Lakhan Singh Yadav, IPS, SP Amroha, APCSIP-2026 |
-| 2026 | Certificate of Appreciation — Prof. Triveni Singh, Ex-IPS, FutureCrime Summit 2026 |
-| 2026 | AWS Student Builder Campus Leader — 6-week programme completed, NIU |
+<p align="center">
+  <img src="assets/achievements.svg" width="100%" alt="Achievements" />
+</p>
 
 <details>
 <summary><b>Certifications, community and leadership</b></summary>
@@ -155,7 +140,7 @@ status      : [ OPEN TO ] Cybersecurity internships, DFIR / OSINT work, and IB /
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> ./github_stats --live`
 
@@ -178,7 +163,7 @@ status      : [ OPEN TO ] Cybersecurity internships, DFIR / OSINT work, and IB /
   <sub><code>&gt; the snake eats my commits. feed it daily.</code></sub>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## `> cat now.txt`
 
@@ -204,6 +189,4 @@ OPEN TO
   <a href="https://samir-raja.cv"><img src="https://img.shields.io/badge/-VIEW_PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=00FF00" alt="Portfolio" /></a>
 </p>
 
-<p align="center"><sub><i>"To be valued, you must be visible — and to be trusted, you must be verifiable."</i></sub></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:003300,50:0d1117,100:000000&section=footer&animation=twinkling" width="100%" alt="footer wave" />
+<img src="assets/footer.svg" width="100%" alt="footer" />

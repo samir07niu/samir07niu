@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<rect width="1200" height="280" rx="16" fill="#0D1117" stroke="#21262D"/>
+<line x1="80" y1="140" x2="1120" y2="140" stroke="#00FF00" stroke-width="3"/>
+<text x="80" y="100" font-family="monospace" font-size="22" font-weight="700" fill="#00FF00">2025</text>
+<text x="80" y="180" font-family="monospace" font-size="15" fill="#FFFFFF">BCA Cyber Security</text>
+<text x="80" y="205" font-family="monospace" font-size="14" fill="#8B949E">starts at NIU</text>
+<text x="380" y="100" font-family="monospace" font-size="22" font-weight="700" fill="#00FF00">2026</text>
+<text x="380" y="180" font-family="monospace" font-size="15" fill="#FFFFFF">UP Police → X Cyber Squad</text>
+<text x="380" y="205" font-family="monospace" font-size="14" fill="#8B949E">AWS Leader • IGNITION 2026</text>
+<text x="680" y="100" font-family="monospace" font-size="22" font-weight="700" fill="#00FF00">2027</text>
+<text x="680" y="180" font-family="monospace" font-size="15" fill="#FFFFFF">Rakshak AI Phase 2 • JAAL</text>
+<text x="680" y="205" font-family="monospace" font-size="14" fill="#8B949E">CLLMSE • GSoC 2027 prep</text>
+<text x="980" y="100" font-family="monospace" font-size="22" font-weight="700" fill="#00FF00">2028</text>
+<text x="980" y="180" font-family="monospace" font-size="15" fill="#FFFFFF">BCA complete</text>
+<text x="980" y="205" font-family="monospace" font-size="14" fill="#8B949E">SSC CGL + IB ACIO-II</text>
+<circle cx="80" cy="140" r="10" fill="#00FF00"/><circle cx="380" cy="140" r="10" fill="#00FF00"/><circle cx="680" cy="140" r="10" fill="#00FF00"/><circle cx="980" cy="140" r="10" fill="#00FF00"/>
+</svg>

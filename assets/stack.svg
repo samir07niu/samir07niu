@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<rect width="1200" height="340" rx="16" fill="#0D1117" stroke="#21262D"/>
+<text x="40" y="50" font-family="monospace" font-size="20" font-weight="700" fill="#00FF00">Languages</text>
+<text x="40" y="85" font-family="monospace" font-size="16" fill="#FFFFFF">Python  •  C  •  C++  •  Go  •  Bash  •  TypeScript  •  SQL</text>
+<text x="40" y="130" font-family="monospace" font-size="20" font-weight="700" fill="#00FF00">Domains</text>
+<text x="40" y="165" font-family="monospace" font-size="16" fill="#FFFFFF">Digital Forensics  •  OSINT  •  VAPT  •  Red Teaming</text>
+<text x="40" y="195" font-family="monospace" font-size="16" fill="#FFFFFF">Malware Analysis  •  Threat Intelligence</text>
+<text x="40" y="240" font-family="monospace" font-size="20" font-weight="700" fill="#00FF00">Backend &amp; Cloud</text>
+<text x="40" y="275" font-family="monospace" font-size="16" fill="#FFFFFF">FastAPI  •  Flask  •  PostgreSQL  •  Docker  •  AWS (S3, CloudFront, Route 53)</text>
+<text x="40" y="315" font-family="monospace" font-size="16" fill="#8B949E">Daily tools: Kali Linux  •  Wireshark  •  Nmap  •  Git  •  VS Code</text>
+</svg>
