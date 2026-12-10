@@ -1,7 +1,3 @@
-# Samir Raja (CYBER07) — profile README v2, Koushick-style structure, Samir's facts only
-
-<!-- Copy this file to samir07niu/samir07niu README.md to push v2. Do NOT copy Koushick's jobs, projects, or credentials — structure only. -->
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:0d1117,100:003300&text=CYBER07&fontSize=64&fontColor=00FF00&fontAlign=50&animation=twinkling&desc=Samir%20Raja%20%C2%B7%20BCA%20Cybersecurity%20%C2%B7%20AWS%20Student%20Builder%20Leader%20%C2%B7%20Cyber%20Crime%20Investigator&descAlign=50&descSize=14" width="100%" alt="Samir Raja CYBER07 - BCA Cybersecurity, AWS Student Builder Leader, Cyber Crime Investigator" />
 
 <p align="center">
